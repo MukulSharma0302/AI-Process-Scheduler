@@ -1,0 +1,16 @@
+<card gap={2}>
+  <row align="center">
+    **.gitignore**
+    <spacer/>
+    <button size="sm" variant="ghost" onClick={()=>GenUI.copy(".venv/\nvenv/\n__pycache__/\n*.pyc\n.env\n.pytest_cache/\n.vscode/")}><icon name="copy" size="sm"/> Copy</button>
+  </row>
+  ```text
+  .venv/
+  venv/
+  __pycache__/
+  *.pyc
+  .env
+  .pytest_cache/
+  .vscode/
+  ```
+</card>
